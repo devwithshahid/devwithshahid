@@ -26,4 +26,6 @@ Python · TypeScript · WebGL / Three.js · Playwright · LLM agent loops & cron
 ---
 
 Code for these experiments is private for now — opens up as each one is ready.
-Main profile: [@shahiddhariwala](https://github.com/shahiddhariwala)
+
+Main profile: [@shahiddhariwala](https://github.com/shahiddhariwala) ·
+X: [@DevWithShahid](https://x.com/DevWithShahid)
