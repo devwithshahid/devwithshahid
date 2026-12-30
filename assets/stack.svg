@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="88" viewBox="0 0 1200 88" fill="none" font-family="'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+
+</defs>
+<style>
+text { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@keyframes chipPulse { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
+.chip { animation: chipPulse 4.2s ease-in-out infinite; }
+
+</style>
+<g class="chip" style="animation-delay: 0.0s"><path d="M 89.32000000000005 25.0 H 178.10000000000005 V 54.0 L 169.10000000000005 63.0 H 80.32000000000005 V 34.0 Z" fill="#081120" stroke="#00f0ff" stroke-opacity="0.8" stroke-width="1.3"/><text x="129.2" y="49.3" font-size="15" fill="#d7f2ff" letter-spacing="1.6" text-anchor="middle">PYTHON</text></g>
+<g class="chip" style="animation-delay: 0.5s"><path d="M 201.10000000000005 25.0 H 332.40000000000003 V 54.0 L 323.40000000000003 63.0 H 192.10000000000005 V 34.0 Z" fill="#081120" stroke="#ff2bd6" stroke-opacity="0.8" stroke-width="1.3"/><text x="262.3" y="49.3" font-size="15" fill="#d7f2ff" letter-spacing="1.6" text-anchor="middle">TYPESCRIPT</text></g>
+<g class="chip" style="animation-delay: 1.0s"><path d="M 355.40000000000003 25.0 H 550.48 V 54.0 L 541.48 63.0 H 346.40000000000003 V 34.0 Z" fill="#081120" stroke="#00f0ff" stroke-opacity="0.8" stroke-width="1.3"/><text x="448.4" y="49.3" font-size="15" fill="#d7f2ff" letter-spacing="1.6" text-anchor="middle">WEBGL / THREE.JS</text></g>
+<g class="chip" style="animation-delay: 1.5s"><path d="M 573.48 25.0 H 704.78 V 54.0 L 695.78 63.0 H 564.48 V 34.0 Z" fill="#081120" stroke="#ff2bd6" stroke-opacity="0.8" stroke-width="1.3"/><text x="634.6" y="49.3" font-size="15" fill="#d7f2ff" letter-spacing="1.6" text-anchor="middle">PLAYWRIGHT</text></g>
+<g class="chip" style="animation-delay: 2.0s"><path d="M 727.78 25.0 H 912.23 V 54.0 L 903.23 63.0 H 718.78 V 34.0 Z" fill="#081120" stroke="#00f0ff" stroke-opacity="0.8" stroke-width="1.3"/><text x="815.5" y="49.3" font-size="15" fill="#d7f2ff" letter-spacing="1.6" text-anchor="middle">LLM AGENT LOOPS</text></g>
+<g class="chip" style="animation-delay: 2.5s"><path d="M 935.23 25.0 H 1119.68 V 54.0 L 1110.68 63.0 H 926.23 V 34.0 Z" fill="#081120" stroke="#ff2bd6" stroke-opacity="0.8" stroke-width="1.3"/><text x="1023.0" y="49.3" font-size="15" fill="#d7f2ff" letter-spacing="1.6" text-anchor="middle">CRON AUTOMATION</text></g>
+</svg>

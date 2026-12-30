@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" fill="none" font-family="'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+
+<linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0a1226"/><stop offset="1" stop-color="#050912"/>
+</linearGradient>
+<radialGradient id="cardTint" cx="0.86" cy="0.5" r="0.7">
+  <stop offset="0" stop-color="#00f0ff" stop-opacity="0.07"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#2a5a80" stop-opacity="0.85"/>
+  <stop offset="0.5" stop-color="#1c3558" stop-opacity="0.7"/>
+  <stop offset="1" stop-color="#ff2bd6" stop-opacity="0.45"/>
+</linearGradient>
+<linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#ff2bd6"/>
+</linearGradient>
+<marker id="arrowC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+  <path d="M 0 0 L 10 5 L 0 10 Z" fill="#00f0ff"/>
+</marker>
+
+</defs>
+<style>
+text { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+.blink { animation: blink 1.05s steps(1) infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: 0.25 } }
+.pulse { animation: pulse 2.2s ease-in-out infinite; }
+
+@keyframes rush {
+  0% { transform: scale(1); opacity: 0; }
+  8% { opacity: 0.9; }
+  65% { opacity: 0.5; }
+  100% { transform: scale(0.14); opacity: 0; }
+}
+.ring { animation: rush 2.4s linear infinite; }
+
+
+</style>
+
+<clipPath id="cClip"><rect x="1" y="1" width="1198" height="188" rx="16"/></clipPath>
+<g clip-path="url(#cClip)">
+  <rect x="1" y="1" width="1198" height="188" fill="url(#cardBg)"/>
+  <rect x="1" y="1" width="1198" height="188" fill="url(#cardTint)"/>
+</g>
+<rect x="1" y="1" width="1198" height="188" rx="16" stroke="url(#cardStroke)" stroke-width="1.5"/>
+<rect x="22" y="26" width="4" height="138" rx="2" fill="url(#accentGrad)"/>
+<text x="40" y="122" font-size="78" font-weight="700" fill="#0d1a30" stroke="#2a537f" stroke-width="1.4" letter-spacing="1">02</text>
+<text x="42" y="148" font-size="11" fill="#526f91" letter-spacing="2.2">EXP_02</text>
+<line x1="164" y1="30" x2="164" y2="160" stroke="#1a3150" stroke-width="1"/>
+<text x="188" y="66" font-size="37" font-weight="700" fill="#effbff" letter-spacing="0.5">voidrunner</text>
+<text x="188" y="104" font-size="19" fill="#b3c9e0" letter-spacing="0.2">Infinite neon tunnel runner in one HTML file — WebGL</text><text x="188" y="130" font-size="19" fill="#b3c9e0" letter-spacing="0.2">ray-cylinder shader, live-synthesized audio, zero deps.</text>
+<path d="M 194 148 H 252.12 V 170 L 246.12 176 H 188 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="220.1" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">WEBGL</text>
+<path d="M 266.12 148 H 374.784 V 170 L 368.784 176 H 260.12 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="317.5" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">GLSL SHADER</text>
+<path d="M 388.784 148 H 480.6 V 170 L 474.6 176 H 382.784 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="431.7" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">WEB AUDIO</text>
+<path d="M 494.6 148 H 586.416 V 170 L 580.416 176 H 488.6 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="537.5" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">ZERO DEPS</text>
+<rect x="739.1" y="146" width="138.9" height="30" rx="15" fill="#00f0ff" fill-opacity="0.08" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/>
+<circle cx="756.1" cy="161" r="4" fill="#00f0ff" class="pulse"/>
+<text x="767.1" y="165.5" font-size="12" font-weight="700" fill="#00f0ff" letter-spacing="1.4">SINGLE FILE</text>
+
+<rect x="908" y="26" width="246" height="138" rx="10" fill="#070d19" stroke="#16304e" stroke-width="1"/>
+<path d="M 908 40 L 908 26 L 922 26" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<path d="M 1140 26 L 1154 26 L 1154 40" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<path d="M 908 150 L 908 164 L 922 164" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<path d="M 1140 164 L 1154 164 L 1154 150" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<g transform="translate(1031,95)">
+  <line x1="0" y1="0" x2="80.0" y2="0.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="56.6" y2="41.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="0.0" y2="58.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="-56.6" y2="41.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="-80.0" y2="0.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="-56.6" y2="-41.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="-0.0" y2="-58.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/><line x1="0" y1="0" x2="56.6" y2="-41.0" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="-88" y1="0" x2="88" y2="0" stroke="#ffe14d" stroke-opacity="0.25" stroke-width="1"/>
+  <rect class="ring" x="-78.0" y="-56.0" width="156" height="112" rx="18" stroke="#00f0ff" stroke-width="2" stroke-opacity="0.9" style="animation-delay: 0.00s"/><rect class="ring" x="-60.0" y="-43.0" width="120" height="86" rx="14" stroke="#ff2bd6" stroke-width="2" stroke-opacity="0.9" style="animation-delay: -0.48s"/><rect class="ring" x="-44.0" y="-31.0" width="88" height="62" rx="11" stroke="#00f0ff" stroke-width="2" stroke-opacity="0.9" style="animation-delay: -0.96s"/><rect class="ring" x="-30.0" y="-21.0" width="60" height="42" rx="8" stroke="#ff2bd6" stroke-width="2" stroke-opacity="0.9" style="animation-delay: -1.44s"/><rect class="ring" x="-17.0" y="-12.0" width="34" height="24" rx="5" stroke="#ffe14d" stroke-width="2" stroke-opacity="0.9" style="animation-delay: -1.92s"/>
+  <circle r="13" fill="#00f0ff" opacity="0.14"/>
+  <circle r="4" fill="#ffe14d" class="pulse"/>
+</g>
+
+
+</svg>

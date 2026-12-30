@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" fill="none" font-family="'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+
+<linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#0a1226"/><stop offset="1" stop-color="#050912"/>
+</linearGradient>
+<radialGradient id="cardTint" cx="0.86" cy="0.5" r="0.7">
+  <stop offset="0" stop-color="#00f0ff" stop-opacity="0.07"/><stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#2a5a80" stop-opacity="0.85"/>
+  <stop offset="0.5" stop-color="#1c3558" stop-opacity="0.7"/>
+  <stop offset="1" stop-color="#ff2bd6" stop-opacity="0.45"/>
+</linearGradient>
+<linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#ff2bd6"/>
+</linearGradient>
+<marker id="arrowC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+  <path d="M 0 0 L 10 5 L 0 10 Z" fill="#00f0ff"/>
+</marker>
+
+</defs>
+<style>
+text { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@keyframes blink { 0%, 49% { opacity: 1 } 50%, 100% { opacity: 0 } }
+.blink { animation: blink 1.05s steps(1) infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: 0.25 } }
+.pulse { animation: pulse 2.2s ease-in-out infinite; }
+
+@keyframes nudge { 0% { transform: translateX(0px); } 100% { transform: translateX(5px); } }
+.nudge { animation: nudge 2.8s ease-in-out infinite alternate; }
+@keyframes swipe { to { stroke-dashoffset: -20; } }
+.swipe { animation: swipe 0.9s linear infinite; }
+
+
+</style>
+
+<clipPath id="cClip"><rect x="1" y="1" width="1198" height="188" rx="16"/></clipPath>
+<g clip-path="url(#cClip)">
+  <rect x="1" y="1" width="1198" height="188" fill="url(#cardBg)"/>
+  <rect x="1" y="1" width="1198" height="188" fill="url(#cardTint)"/>
+</g>
+<rect x="1" y="1" width="1198" height="188" rx="16" stroke="url(#cardStroke)" stroke-width="1.5"/>
+<rect x="22" y="26" width="4" height="138" rx="2" fill="url(#accentGrad)"/>
+<text x="40" y="122" font-size="78" font-weight="700" fill="#0d1a30" stroke="#2a537f" stroke-width="1.4" letter-spacing="1">03</text>
+<text x="42" y="148" font-size="11" fill="#526f91" letter-spacing="2.2">EXP_03</text>
+<line x1="164" y1="30" x2="164" y2="160" stroke="#1a3150" stroke-width="1"/>
+<text x="188" y="66" font-size="37" font-weight="700" fill="#effbff" letter-spacing="0.5">slice-debt</text>
+<text x="188" y="104" font-size="19" fill="#b3c9e0" letter-spacing="0.2">One swipe to split a ₹400 pizza fairly. Browser game</text><text x="188" y="130" font-size="19" fill="#b3c9e0" letter-spacing="0.2">with a design brief, a written spec and Playwright E2E.</text>
+<path d="M 194 148 H 294.24 V 170 L 288.24 176 H 188 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="241.1" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">PLAYWRIGHT</text>
+<path d="M 308.24 148 H 425.328 V 170 L 419.328 176 H 302.24 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="363.8" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">DESIGN BRIEF</text>
+<path d="M 439.328 148 H 556.4159999999999 V 170 L 550.4159999999999 176 H 433.328 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="494.9" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">WRITTEN SPEC</text>
+<path d="M 570.4159999999999 148 H 687.5039999999999 V 170 L 681.5039999999999 176 H 564.4159999999999 V 154 Z" fill="#00f0ff" fill-opacity="0.055" stroke="#215273" stroke-width="1.1"/><text x="626.0" y="166.5" font-size="12" fill="#9fd8ff" letter-spacing="1.2" text-anchor="middle">BROWSER GAME</text>
+<rect x="747.8" y="146" width="130.2" height="30" rx="15" fill="#00f0ff" fill-opacity="0.08" stroke="#00f0ff" stroke-opacity="0.55" stroke-width="1.2"/>
+<circle cx="764.8" cy="161" r="4" fill="#00f0ff" class="pulse"/>
+<text x="775.8" y="165.5" font-size="12" font-weight="700" fill="#00f0ff" letter-spacing="1.4">E2E TESTED</text>
+
+<rect x="908" y="26" width="246" height="138" rx="10" fill="#070d19" stroke="#16304e" stroke-width="1"/>
+<path d="M 908 40 L 908 26 L 922 26" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<path d="M 1140 26 L 1154 26 L 1154 40" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<path d="M 908 150 L 908 164 L 922 164" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<path d="M 1140 164 L 1154 164 L 1154 150" stroke="#00f0ff" stroke-width="1.5" opacity="0.35"/>
+<g transform="translate(1020,92)">
+  <path d="M 38.85 20.66 A 44 44 0 1 1 38.85 -20.66 L 0 0 Z" fill="#171126" stroke="#ffe14d" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 30.02 15.96 A 34 34 0 1 1 30.02 -15.96" stroke="#ff2bd6" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="3 5"/>
+  <circle cx="-20" cy="-12" r="4" fill="#ff2bd6" fill-opacity="0.85"/><circle cx="-6" cy="-24" r="4" fill="#ff2bd6" fill-opacity="0.85"/><circle cx="10" cy="-16" r="4" fill="#ff2bd6" fill-opacity="0.85"/><circle cx="-26" cy="8" r="4" fill="#ff2bd6" fill-opacity="0.85"/><circle cx="-10" cy="22" r="4" fill="#ff2bd6" fill-opacity="0.85"/><circle cx="8" cy="24" r="4" fill="#ff2bd6" fill-opacity="0.85"/><circle cx="-30" cy="-2" r="4" fill="#ff2bd6" fill-opacity="0.85"/>
+  <g transform="translate(15,0)">
+    <g class="nudge">
+      <path d="M 0 0 L 38.85 -20.66 A 44 44 0 0 1 38.85 20.66 Z" fill="#1f1633" stroke="#ffe14d" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="18" cy="2" r="4" fill="#ff2bd6" fill-opacity="0.9"/>
+      <circle cx="28" cy="-6" r="3" fill="#ff2bd6" fill-opacity="0.7"/>
+    </g>
+  </g>
+</g>
+<rect x="1066" y="52" width="52" height="24" rx="5" fill="#161226" stroke="#ffe14d" stroke-opacity="0.7" stroke-width="1.2"/>
+<text x="1092" y="68" font-size="12.5" font-weight="700" fill="#ffe14d" text-anchor="middle">₹400</text>
+<text x="1020" y="146" font-size="9" fill="#00f0ff" letter-spacing="2" text-anchor="middle">SWIPE</text>
+<path d="M 982 155 H 1056" stroke="#00f0ff" stroke-width="1.5" stroke-dasharray="5 5" class="swipe" marker-end="url(#arrowC)"/>
+
+
+</svg>

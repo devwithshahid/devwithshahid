@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" fill="none" font-family="'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+<defs>
+
+<linearGradient id="tl" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#00f0ff" stop-opacity="0"/>
+  <stop offset="0.18" stop-color="#00f0ff" stop-opacity="0.75"/>
+  <stop offset="0.5" stop-color="#ff2bd6" stop-opacity="0.65"/>
+  <stop offset="0.82" stop-color="#00f0ff" stop-opacity="0.75"/>
+  <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="fadeG" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#000"/><stop offset="0.035" stop-color="#fff"/>
+  <stop offset="0.965" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</linearGradient>
+<mask id="fade"><rect width="1200" height="54" fill="url(#fadeG)"/></mask>
+
+</defs>
+<style>
+text { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+
+@keyframes scroll { 0% { transform: translateX(0px); } 100% { transform: translateX(-1700px); } }
+.scroll { animation: scroll 28s linear infinite; }
+
+</style>
+
+<rect width="1200" height="54" fill="#05080f"/>
+<rect y="0" width="1200" height="1.5" fill="url(#tl)"/>
+<rect y="52.5" width="1200" height="1.5" fill="url(#tl)"/>
+<g mask="url(#fade)">
+  <g class="scroll">
+    <g transform="translate(-1700,0)"><text x="30" y="34" font-size="15.5" letter-spacing="2" textLength="1640" lengthAdjust="spacing"><tspan fill="#ff2bd6">◆ </tspan><tspan fill="#00f0ff">AGENT ONLINE</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">DAILY-LESSON-ENGINE</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#ffe14d">08:30 IST</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">VOIDRUNNER</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#5ee7ff">WEBGL RAY-CYLINDER</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">SLICE-DEBT</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#5ee7ff">PLAYWRIGHT E2E</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">EXPERIMENTS IN AGENTIC ENGINEERING</tspan><tspan fill="#ff2bd6">  ◆  </tspan></text></g>
+    <g transform="translate(0,0)"><text x="30" y="34" font-size="15.5" letter-spacing="2" textLength="1640" lengthAdjust="spacing"><tspan fill="#ff2bd6">◆ </tspan><tspan fill="#00f0ff">AGENT ONLINE</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">DAILY-LESSON-ENGINE</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#ffe14d">08:30 IST</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">VOIDRUNNER</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#5ee7ff">WEBGL RAY-CYLINDER</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">SLICE-DEBT</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#5ee7ff">PLAYWRIGHT E2E</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">EXPERIMENTS IN AGENTIC ENGINEERING</tspan><tspan fill="#ff2bd6">  ◆  </tspan></text></g>
+    <g transform="translate(1700,0)"><text x="30" y="34" font-size="15.5" letter-spacing="2" textLength="1640" lengthAdjust="spacing"><tspan fill="#ff2bd6">◆ </tspan><tspan fill="#00f0ff">AGENT ONLINE</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">DAILY-LESSON-ENGINE</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#ffe14d">08:30 IST</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">VOIDRUNNER</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#5ee7ff">WEBGL RAY-CYLINDER</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">SLICE-DEBT</tspan><tspan fill="#526f91"> · </tspan><tspan fill="#5ee7ff">PLAYWRIGHT E2E</tspan><tspan fill="#ff2bd6">  ◆  </tspan><tspan fill="#d9ecff">EXPERIMENTS IN AGENTIC ENGINEERING</tspan><tspan fill="#ff2bd6">  ◆  </tspan></text></g>
+  </g>
+</g>
+
+</svg>
